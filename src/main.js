@@ -50,6 +50,7 @@ document.body.appendChild(renderer.domElement);
 
 // 2. Add the VR Button
 document.body.appendChild(VRButton.createButton(renderer));
+// Window resize handling
 window.addEventListener( 'resize', onWindowResize );
 
 function onWindowResize() {
