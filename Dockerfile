@@ -20,5 +20,5 @@ EXPOSE 8080
 
 # Start the application
 # Note: If your entry file is not 'index.js', change it below (e.g., server.js)
-CMD [ "node", "index.js" ]
+CMD [ "node", "main.js" ]
 
